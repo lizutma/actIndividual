@@ -4,8 +4,8 @@ class Accion:
 
 class AccionGuerrero(Accion):
     def hacer(self):
-        return "¡Atacar!"
+        return "Atacar"
 
 class AccionAgricultor(Accion):
     def hacer(self):
-        return "¡Cultivar!"
+        return "Cultivar"
